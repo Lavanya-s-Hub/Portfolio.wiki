@@ -36,8 +36,8 @@
 
 1. **Compose a new email**:
    - Click **Compose** in the left sidebar.
-   - In the **"To"** field, enter the recipient's email address.
-   - Enter a **subject** in the "Subject" field.
+   - In the **To** field, enter the recipient's email address.
+   - Enter a **subject** in the **Subject** field.
    - Write your message in the email body.
 2. **Attach files**: Click the **paperclip icon** to attach files from your computer.
 3. **Send the email**: When ready, click **Send**.
