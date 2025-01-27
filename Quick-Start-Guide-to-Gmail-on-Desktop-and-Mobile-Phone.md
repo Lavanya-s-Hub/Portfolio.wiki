@@ -7,7 +7,7 @@
 #### Sign In to Gmail
 
 1. **Open your browser**: Launch a web browser such as Microsoft Edge, Google Chrome, or Mozilla Firefox.
-2. **Navigate to Gmail**: Type [[gmail.com](https://www.gmail.com/)](https://www.gmail.com) in the address bar and press **Enter**.
+2. **Navigate to Gmail**: Type [gmail.com](https://www.gmail.com) in the address bar and press **Enter**.
 3. **Sign in**:
    - Enter your **Google account email address** (e.g., [username@gmail.com](mailto:username@gmail.com)), and select **Next**.
    - Enter your **password**, and select **Next**.
